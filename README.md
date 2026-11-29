@@ -8,13 +8,15 @@ This page is where Moss is downloaded. Moss's own code is private; this reposito
 
 | | Download | Needs |
 |---|---|---|
-| **Moss for Mac** | [Latest Mac release](https://github.com/TheFlamesOfFury/moss-releases/releases/tag/mac-v1.0.0) (`Moss-1.0.0.dmg`) | macOS 26 or later, Apple-chip or Intel |
+| **Moss for Mac** | [Latest Mac release](https://github.com/TheFlamesOfFury/moss-releases/releases/tag/mac-v0.3.2) (`Moss-0.3.2.dmg`) | macOS 26 or later, Apple-chip or Intel |
 | **Moss for Windows** | [Latest Windows release](https://github.com/TheFlamesOfFury/moss-releases/releases/tag/windows-v0.3.2) (`Moss-Setup-0.3.2.exe`) | 64-bit Windows 10 (version 2004 or later) or Windows 11 |
 
 Each release lists the file's SHA-256, so you can check your download.
 
 ### Installing on a Mac
 Open the DMG and drag Moss to Applications. Moss isn't notarised yet, so the first time macOS stops it: go to **System Settings → Privacy & Security** and click **Open Anyway** (once).
+
+From 0.3.2, Moss for Mac can update itself: switch on **Settings → Check for updates** (off until you do). Its version numbers now match Moss for Windows, so 0.3.2 replaces the earlier 1.0.0; download it once by hand.
 
 ### Installing on Windows
 Run `Moss-Setup-0.3.2.exe`. It installs for your Windows user only (no admin needed) and includes everything Moss needs. Moss isn't code-signed yet, so Windows may say "Windows protected your PC" or "unknown publisher": choose **More info → Run anyway**. Uninstall from **Settings → Apps**.
